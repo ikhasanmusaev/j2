@@ -1,0 +1,3 @@
+mohi
+uxlash 
+ingliz tili
