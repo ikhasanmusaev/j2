@@ -1,0 +1,3 @@
+Asadbek Baxitov
+Matematika
+gaming
